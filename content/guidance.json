@@ -1,0 +1,122 @@
+{
+  "note": "Illustrative guidance written for this demo from widely published perioperative advice. A clinic replaces it with its own clinician-reviewed protocols before any patient sees it.",
+  "items": [
+    {
+      "id": "pre-smoking",
+      "phase": "pre",
+      "title": "Stop smoking now",
+      "text": "Stopping smoking before surgery lowers the risk of wound and lung problems. The earlier the better: stopping at least four weeks before surgery helps most, but stopping at any point helps. Ask your care team about support to quit.",
+      "appliesTo": ["smoker"],
+      "requiredFor": ["smoker"],
+      "basis": "Smoking cessation guidance (WHO; American College of Surgeons Strong for Surgery)"
+    },
+    {
+      "id": "pre-glucose",
+      "phase": "pre",
+      "title": "Keep your blood sugar in range",
+      "text": "High blood sugar around surgery raises the chance of infection. Check your sugar as your doctor has told you and bring your readings to your pre-op visit. Don't change your diabetes medicines on your own; your surgical team will tell you what to take before surgery.",
+      "appliesTo": ["diabetes"],
+      "requiredFor": ["diabetes"],
+      "basis": "Glycemic control guidance (American College of Surgeons Strong for Surgery)"
+    },
+    {
+      "id": "pre-alcohol",
+      "phase": "pre",
+      "title": "Talk to us about alcohol",
+      "text": "Drinking every day can raise the risk of problems after surgery. Tell your care team honestly how much you usually drink so they can plan safely. If you drink heavily, don't stop all at once without talking to them first, because stopping suddenly can be dangerous.",
+      "appliesTo": ["daily-alcohol"],
+      "requiredFor": ["daily-alcohol"],
+      "basis": "Alcohol screening before surgery (common perioperative practice)"
+    },
+    {
+      "id": "pre-protein",
+      "phase": "pre",
+      "title": "Eat protein at every meal",
+      "text": "Your body uses protein to heal. Include a protein food at each meal, such as eggs, fish, chicken, beans, yogurt or tofu.",
+      "appliesTo": ["all"],
+      "requiredFor": ["low-albumin"],
+      "basis": "Nutrition guidance (American College of Surgeons Strong for Surgery)"
+    },
+    {
+      "id": "pre-walking",
+      "phase": "pre",
+      "title": "Walk every day",
+      "text": "Build up to about 30 minutes of walking on most days, at a pace where you can still talk. If pain or a health condition limits walking, ask your care team for a safe alternative.",
+      "appliesTo": ["all"],
+      "requiredFor": ["low-activity"],
+      "basis": "Prehabilitation exercise guidance (common perioperative practice)"
+    },
+    {
+      "id": "pre-breathing",
+      "phase": "pre",
+      "title": "Practise deep breathing",
+      "text": "A few times a day, take 10 slow, deep breaths. If you were given a breathing device (an incentive spirometer), practise with it as shown.",
+      "appliesTo": ["all"],
+      "requiredFor": ["abdominal-surgery"],
+      "basis": "Lung expansion guidance (ERAS-style pathways)"
+    },
+    {
+      "id": "pre-medicines",
+      "phase": "pre",
+      "title": "Bring a list of your medicines",
+      "text": "Bring a list of every medicine and supplement you take to your pre-op visit. Some, like blood thinners and some supplements, may need to be paused before surgery, but only your surgical team should tell you when.",
+      "appliesTo": ["all"],
+      "requiredFor": ["all"],
+      "basis": "Medication review guidance (American College of Surgeons Strong for Surgery)"
+    },
+    {
+      "id": "pre-home",
+      "phase": "pre",
+      "title": "Get your home ready",
+      "text": "Set up a place to rest on one floor, clear tripping hazards such as loose rugs, and arrange a ride home and someone to help you for the first days.",
+      "appliesTo": ["all"],
+      "requiredFor": ["joint-replacement"],
+      "basis": "Discharge planning guidance (common practice after joint replacement)"
+    },
+    {
+      "id": "post-moving",
+      "phase": "post",
+      "title": "Get moving soon after surgery",
+      "text": "Your team will help you sit up and walk soon after surgery. Short, frequent walks help prevent blood clots and lung problems.",
+      "appliesTo": ["all"],
+      "requiredFor": ["all"],
+      "basis": "Early mobilization (ERAS-style pathways)"
+    },
+    {
+      "id": "post-incision",
+      "phase": "post",
+      "title": "Look after your incision",
+      "text": "Keep your incision clean and dry, and follow your surgeon's instructions about bathing. Check it every day for redness, swelling or drainage.",
+      "appliesTo": ["all"],
+      "requiredFor": ["all"],
+      "basis": "Wound care guidance (common discharge instructions)"
+    },
+    {
+      "id": "post-pain",
+      "phase": "post",
+      "title": "Use pain medicine as prescribed",
+      "text": "Take your pain medicine exactly as your surgeon prescribed. Don't take extra doses. If your pain isn't controlled, contact your care team.",
+      "appliesTo": ["all"],
+      "requiredFor": ["all"],
+      "basis": "Safe pain management (American College of Surgeons Strong for Surgery)"
+    },
+    {
+      "id": "post-physio",
+      "phase": "post",
+      "title": "Do your physical therapy exercises",
+      "text": "Do the exercises your physical therapist gives you, every day. They help you regain movement and strength in your new joint.",
+      "appliesTo": ["joint-replacement"],
+      "requiredFor": ["joint-replacement"],
+      "basis": "Rehabilitation after joint replacement (common practice)"
+    },
+    {
+      "id": "post-warning-signs",
+      "phase": "post",
+      "title": "Know when to call",
+      "text": "Call your care team for a fever over 101°F (38.3°C), redness, swelling or drainage from your incision that is getting worse, pain or swelling in your calf, or vomiting that stops you keeping fluids down. Call 911 for chest pain or trouble breathing.",
+      "appliesTo": ["all"],
+      "requiredFor": ["all"],
+      "basis": "Common discharge warning signs"
+    }
+  ]
+}

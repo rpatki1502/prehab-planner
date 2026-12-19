@@ -1,0 +1,30 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Types
+        run: npx tsc --noEmit
+      - name: Unit tests (plan rules, triage, privacy, approval)
+        run: npx vitest run
+      - name: Outcome test set (stand-in agents, no API key)
+        run: npx tsx evals/run.ts --min-pass 1
+      - name: Dependencies have no high-severity advisories
+        run: npm audit --omit=dev --audit-level=high
+      - name: Production build
+        run: npx vite build

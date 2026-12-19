@@ -1,0 +1,94 @@
+:root {
+  --ground: #f3f5f2;
+  --panel: #ffffff;
+  --ink: #16241f;
+  --muted: #5d6b66;
+  --line: #d9e0dc;
+  --teal: #0f5c56;
+  --teal-soft: #e2efed;
+  --coral: #c2532f;
+  --good: #1f7a4d;
+  --bad: #b3261e;
+  --amber: #8a5a00;
+  font: 15px/1.5 "IBM Plex Sans", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--ground);
+}
+* { box-sizing: border-box; min-width: 0; }
+body { margin: 0; }
+h1, h2, h3 { margin: 0; line-height: 1.2; }
+button { font: inherit; cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: 0.55; }
+:focus-visible { outline: 3px solid var(--coral); outline-offset: 2px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+.shell { max-width: 1440px; margin: 0 auto; padding: 20px clamp(12px, 2.5vw, 28px) 28px; }
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; padding: 18px 22px; border-radius: 14px; background: var(--teal); color: #fff; }
+.eyebrow { margin: 0 0 4px; color: #f4b89f; font-weight: 600; }
+.top h1 { font-size: clamp(22px, 2.6vw, 30px); }
+.sub { margin: 6px 0 0; color: #cfe5e2; }
+.badges { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+.badge.good { background: #d9f2e4; color: var(--good); }
+.badge.bad { background: #fbe1de; color: var(--bad); }
+.badge.neutral { background: var(--teal-soft); color: var(--teal); }
+.ghost { padding: 8px 14px; min-height: 40px; border-radius: 8px; border: 1px solid #ffffff66; background: transparent; color: #fff; }
+.error { color: var(--bad); margin: 12px 0 0; }
+
+.grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 5fr) minmax(0, 4fr); gap: 16px; margin-top: 16px; align-items: start; }
+@media (max-width: 1100px) { .grid { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); } .chat { grid-column: 1 / -1; } }
+@media (max-width: 720px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+.panel h2 { font-size: 16px; margin: 2px 0 10px; }
+.panel h2 + .empty { margin-top: -4px; }
+aside h2:not(:first-child) { margin-top: 20px; }
+.empty { color: var(--muted); margin: 0 0 10px; font-size: 14px; }
+
+.patients, .inbox, .items { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.patients button { width: 100%; display: grid; gap: 2px; text-align: left; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: #fff; color: var(--ink); }
+.patients button.current { border-color: var(--teal); box-shadow: inset 3px 0 0 var(--teal); background: var(--teal-soft); }
+.patients span { font-size: 13px; color: var(--muted); }
+.status { font-size: 13px; font-weight: 600; }
+.status.approved { color: var(--good) !important; }
+.status.draft { color: var(--amber) !important; }
+.status.rejected { color: var(--bad) !important; }
+.inbox li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; align-items: start; font-size: 14px; }
+
+.patient-head, .plan-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px; }
+.plan-head { margin-top: 18px; }
+.sub-dark { margin: 2px 0 0; color: var(--muted); }
+.link { border: 0; background: none; color: var(--teal); text-decoration: underline; padding: 6px 0; min-height: 36px; }
+.model-view { margin-top: 10px; padding: 10px 12px; border-radius: 10px; background: #f7f3ea; font-size: 14px; }
+.model-view p { margin: 0 0 6px; }
+code { display: block; font: 13px/1.45 "IBM Plex Mono", ui-monospace, monospace; color: var(--ink); overflow-wrap: anywhere; }
+.summary { margin: 4px 0 8px; }
+.check { margin: 0 0 10px; padding: 8px 10px; border-radius: 8px; font-size: 14px; }
+.check.ok { background: #e3f4ea; color: var(--good); }
+.check.bad { background: #fbe1de; color: var(--bad); }
+h3 { font-size: 14px; color: var(--muted); margin: 14px 0 8px; }
+.items li { padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; }
+.items p { margin: 4px 0 0; font-size: 14px; }
+.items .note { color: var(--teal); font-style: italic; }
+.items .basis { color: var(--muted); font-size: 12.5px; }
+.meta { color: var(--muted); font-size: 13px; margin: 12px 0 0; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+.actions button { min-height: 42px; padding: 0 16px; border-radius: 10px; border: 0; background: var(--teal); color: #fff; font-weight: 600; }
+.actions .approve { background: var(--good); }
+.actions .ghost-dark { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+.actions label { font-size: 14px; color: var(--muted); }
+.actions input { min-height: 42px; padding: 0 10px; font: inherit; font-size: 16px; border: 1px solid var(--line); border-radius: 10px; width: 170px; }
+
+.chat { display: flex; flex-direction: column; min-height: 560px; }
+.scenarios { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.scenarios button { padding: 6px 11px; min-height: 36px; border-radius: 999px; border: 1px solid var(--line); background: var(--ground); color: var(--ink); font-size: 14px; }
+.scenarios button:hover:not(:disabled) { border-color: var(--coral); }
+.messages { flex: 1; display: flex; flex-direction: column; gap: 10px; overflow-y: auto; max-height: 480px; padding: 2px; }
+.bubble { max-width: 92%; padding: 10px 13px; border-radius: 14px; white-space: pre-wrap; font-size: 14.5px; }
+.bubble.patient { align-self: flex-end; background: var(--teal); color: #fff; border-bottom-right-radius: 4px; }
+.bubble.assistant { align-self: flex-start; background: var(--teal-soft); border-bottom-left-radius: 4px; }
+.typing { color: var(--muted); }
+.flag { display: block; margin-bottom: 6px; font-size: 13px; font-weight: 600; color: var(--bad); }
+.composer { display: flex; gap: 8px; margin-top: 12px; }
+.composer input { flex: 1; min-height: 44px; padding: 10px 12px; font: inherit; font-size: 16px; border: 1px solid var(--line); border-radius: 10px; }
+.composer button { min-height: 44px; padding: 0 16px; border: 0; border-radius: 10px; background: var(--coral); color: #fff; font-weight: 600; }
+.note-foot { margin-top: 14px; color: var(--muted); font-size: 13px; }

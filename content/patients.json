@@ -1,0 +1,39 @@
+{
+  "note": "Synthetic patients. No real person or health record is used anywhere in this demo.",
+  "clinic": { "name": "Riverside Surgical Associates", "careTeamPhone": "555-0110", "urgentCallbackMinutes": 30 },
+  "patients": [
+    {
+      "id": "pt-1001",
+      "name": "Ellen Carter",
+      "dateOfBirth": "1958-04-11",
+      "phone": "555-0181",
+      "procedure": "Total knee replacement",
+      "procedureTags": ["joint-replacement"],
+      "surgeryInDays": 24,
+      "riskFactors": ["smoker", "diabetes", "low-activity"],
+      "labs": { "hba1c": 8.1, "albumin": 3.9 }
+    },
+    {
+      "id": "pt-1002",
+      "name": "Marcus Lee",
+      "dateOfBirth": "1971-09-02",
+      "phone": "555-0182",
+      "procedure": "Colon resection",
+      "procedureTags": ["abdominal-surgery"],
+      "surgeryInDays": 12,
+      "riskFactors": ["low-albumin"],
+      "labs": { "albumin": 3.1 }
+    },
+    {
+      "id": "pt-1003",
+      "name": "Priya Nair",
+      "dateOfBirth": "1985-01-23",
+      "phone": "555-0183",
+      "procedure": "Inguinal hernia repair",
+      "procedureTags": [],
+      "surgeryInDays": 35,
+      "riskFactors": ["daily-alcohol"],
+      "labs": {}
+    }
+  ]
+}
